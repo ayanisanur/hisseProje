@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="dist/output.css" rel="stylesheet">
+</head>
+<body>
+    <main class="w-full h-auto flex flex-col justify-center items-center py-10 px-4 md:px-6 lg:px-0">
+        <div class="gap-[80px] flex flex-col w-full max-w-[1296px]">
+
+        <div class="selectDataContent flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+            <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full sm:w-auto">
+                <select class="text-[16px] h-[48px] w-full sm:min-w-[306px]">
+                    <option value selected>Hisse Adı Seçiniz</option>
+                    <option value="vol">Hacim</option>
+                    <option value="price">Fiyat</option>
+                    <option value="change">Değişim</option>
+                </select>
+            </div>
+            <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full sm:w-auto">
+                <select class="text-[16px] h-[48px] w-full sm:min-w-[306px]">
+                    <option value selected>Hisse Adı Seçiniz</option>
+                    <option value="vol">Hacim</option>
+                    <option value="price">Fiyat</option>
+                    <option value="change">Değişim</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="tableContent flex flex-col gap-[12px]">
+            <div class="dataTableTitle flex justify-between text-left max-w-[1296px] w-full">
+                <h1 class="text-[20px] md:text-[24px] leading-[30px] font-bold">Hisse Fiyatları</h1>
+                <button class="dataAllBtn bg-[#292F890F] py-[3px] px-[12px] gap-[8px] rounded-sm max-w-[88px] w-full">
+                    <span>Tümü</span>
+                </button>
+            </div>
+            <div class="dataTable flex justify-center overflow-x-auto -webkit-overflow-scrolling-touch">
+                <table class="min-w-[700px] w-full">
+                    <thead class="bg-[#292F890F]">
+                        <tr class="dataFirstRow">
+                            <th class="dataTitleFirst p-4 min-w-[144px] font-normal text-[12px] leading-[20px] text-[#062849] text-left">HİSSE</th>
+                            <th class="dataTitle">SON</th>
+                            <th class="dataTitle">DÜN</th>
+                            <th class="dataTitle">YÜKSEK</th>
+                            <th class="dataTitle">DÜŞÜK</th>
+                            <th class="dataTitle">AĞ. ORT.</th>
+                            <th class="dataTitle">HACİM (LOT)</th>
+                            <th class="dataTitle">HACİM TL</th>
+                            <th class="dataTitle">SON 24 SAAT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="dataFirstRow">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow bg-[#06284905]">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow bg-[#06284905]">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow bg-[#06284905]">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow bg-[#06284905]">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="dataFirstRow bg-[#06284905]">
+                            <td class="dataFirstCol">BTC/USDT</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol">23.522,85</td>
+                            <td class="dataCol flex justify-end">
+                                <div class="bg-[#D51317]/10 max-w-[72px] w-full py-[4px] px-[6px] rounded-sm">
+                                    <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="flex justify-end px-[15px] py-[16px]">
+                <p class="text-[11px] text-[#062849] opacity-60">Son güncelleme: <span class="font-bold">12 Aralık 2022 - 20:30</span></p>
+            </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-between gap-3">
+            <div class="flex items-center">
+                <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849]">&#8249;</button>
+                <div class="flex flex-row items-center">
+                    <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849] opacity-60">1</button>
+                    <button class="w-[32px] h-[32px] flex items-center justify-center bg-[#292F89] text-white rounded-md">2</button>
+                    <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849] opacity-60">3</button>
+                    <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849] opacity-60">4</button>
+                    <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849] opacity-60">5</button>
+                    <span class="px-[4px] opacity-60 text-[#062849]">...</span>
+                    <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849] opacity-60">22</button>
+                </div>
+                <button class="w-[32px] h-[32px] flex items-center justify-center text-[#062849]">&#8250;</button>
+            </div>
+            <div class="flex items-center gap-[12px]">
+                <div class="selectData border border-[#292F891A] rounded-sm">
+                    <select class="text-[16px] h-[32px] text-[#062849] opacity-60 px-[12px] max-w-[70px] w-full">
+                        <option valueSelected="one">1</option>
+                        <option value="two">2</option>
+                        <option value="three">3</option>
+                    </select>
+                </div>
+                <span class="text-[#062849] opacity-60 text-[16px]">1 - 15 324 sayfa</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-[18px] w-full">
+
+            <div class="lg:col-span-8 w-full flex-col gap-[48px] grid">
+
+                <div class="flex flex-wrap gap-[12px] md:gap-[20px]">
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[150px]">
+                        <select class="text-[16px] h-[48px] p-[12px] w-full">
+                            <option value selected>Tüm Hisseler</option>
+                            <option value="vol">Hacim</option>
+                            <option value="price">Fiyat</option>
+                            <option value="change">Değişim</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[150px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>Hisselerin Performansı</option>
+                            <option value="vol">Hacim</option>
+                            <option value="price">Fiyat</option>
+                            <option value="change">Değişim</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[150px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>Tarih Aralığı</option>
+                            <option value="vol">Hacim</option>
+                            <option value="price">Fiyat</option>
+                            <option value="change">Değişim</option>
+                        </select>
+                    </div>
+                    <div class="w-full sm:w-auto">
+                        <button class="h-[48px] w-full sm:min-w-[120px] bg-[#D51317] py-[6px] px-[12px] gap-[8px] rounded-lg">
+                            <span class="flex justify-center items-center text-[14px] text-white leading-[18px] font-normal">Listele</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-[#292F89] h-auto grid p-[16px]">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-[16px]">
+                        <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                            <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                                <p class="font-bold text-[16px] leading-[20px]">DOLAR</p>
+                                <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                    <span class="rateDown text-[#D51317]">-2,6%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                            <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                                <p class="font-bold text-[16px] leading-[20px]">EURO</p>
+                                <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                    <span class="rateDown text-[#D51317]">-2,6%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#3DB472] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#3DB472] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                            <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                                <p class="font-bold text-[16px] leading-[20px]">STERLİN</p>
+                                <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                    <span class="rateDown text-[#D51317]">-2,6%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                                <div class="flex flex-col">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#292F89] h-auto grid p-[16px]">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-[16px] w-full">
+                        <div class="bg-white w-full sm:max-w-[33%] h-auto flex flex-col rounded-sm p-[12px]">
+                            <div class="flex flex-row justify-start items-center gap-[12px]">
+                                <p class="font-bold text-[16px] leading-[20px]">Bitcoin Dolar Fiyatı</p>
+                                <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                    <span class="rateDown text-[#D51317]">-2,6%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-[48px] justify-start items-center pt-[13px]">
+                                <div class="flex flex-col">
+                                    <p class="text-[#D51317] font-bold text-[16px]">16,6400 $</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white w-full sm:max-w-[67%] rounded-sm py-[12px] px-[16px]">
+                            <div class="flex flex-wrap gap-[24px] justify-start items-center">
+                                <div class="flex flex-col gap-[4px]">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#062849] font-bold text-[16px]">16,6400 $</p>
+                                </div>
+                                <div class="flex flex-col gap-[4px]">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p>
+                                    <p class="text-[#062849] font-bold text-[16px]">16,6400 $</p>
+                                </div>
+                                <div class="flex flex-col gap-[4px]">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">FARK</p>
+                                    <p class="text-[#062849] font-bold text-[16px]">6,6400 $</p>
+                                </div>
+                                <div class="flex flex-col gap-[4px]">
+                                    <p class="text-[#062849] text-[11px] font-bold opacity-40">SAAT</p>
+                                    <p class="text-[#062849] font-bold text-[16px]">12:34</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#292F89] h-auto p-[16px] flex flex-col gap-[24px]">
+                    <div>
+                        <h1 class="text-[16px] leading-[30px] text-white font-bold capitalize">döviz çevirici</h1>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-[12px] sm:gap-[24px]">
+                        <div class="relative w-full flex flex-row items-center justify-center">
+                            <input type="text" value="1450"
+                                class="w-full bg-white text-black rounded-sm px-[16px] py-[10px] outline-none text-left font-bold">
+                            <span class="absolute right-[12px] top-1/2 -translate-y-1/2 text-black font-bold">$</span>
+                        </div>
+                        <div class="flex flex-row items-center justify-center w-full">
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white">
+                                <option>Amerikan Doları</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <button class="h-[40px] w-[40px]">
+                                <img src="icons/doviz.png">
+                            </button>
+                        </div>
+                        <div class="flex flex-row items-center justify-center w-full">
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white text-[16px]">
+                                <option>Türk Lirası</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-[20px] text-white">1450 $ = <b>1034,60 ₺</b></span>
+                    </div>
+                </div>
+
+                <div class="bg-[#292F89] h-auto p-[16px] flex flex-col gap-[12px]">
+                    <div>
+                        <h1 class="text-[14px] text-white font-bold">DÖVİZ ÇEVİRİCİ</h1>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-[12px] sm:gap-[24px]">
+                        <div class="relative w-full flex flex-row items-center justify-center">
+                            <input type="text" value="1450"
+                                class="w-full bg-white text-black rounded-sm px-[16px] py-[10px] outline-none text-left font-bold">
+                            <span class="absolute right-[12px] top-1/2 -translate-y-1/2 text-black font-bold">$</span>
+                        </div>
+                        <div class="flex flex-row items-center justify-center w-full">
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white">
+                                <option>Amerikan Doları</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-row items-center justify-center w-full">
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white text-[16px]">
+                                <option>Türk Lirası</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select>
+                        </div>
+                        <div class="w-full sm:w-auto">
+                            <button class="h-[48px] w-full sm:min-w-[120px] bg-[#D51317] py-[6px] px-[12px] gap-[8px] rounded-lg">
+                                <span class="flex justify-center items-center text-[14px] text-white leading-[18px] font-normal">Hesapla</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F891A] rounded-sm overflow-x-auto">
+                    <div class="flex flex-row justify-center items-center min-w-max">
+                        <a href="#" class="bist">bist tum</a>
+                        <a href="#" class="bist">bist 100</a>
+                        <a href="#" class="bist">bist 50</a>
+                        <a href="#" class="bist">bist 30</a>
+                        <a href="#" class="bist">endexler</a>
+                        <a href="#" class="bist">en çok arananlar</a>
+                        <a href="#" class="bist">en çok azalanlar</a>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F891A] h-auto rounded-[18px] flex flex-col sm:flex-row gap-2 p-1">
+                    <div class="relative w-full sm:max-w-[317px] grid items-center gap-[8px] pl-[2px]">
+                        <div class="absolute pl-2">
+                            <img src="icons/search-normal.svg" alt="Ara" class="w-6 h-6">
+                        </div>
+                        <input type="text"
+                            class="block w-full py-[6px] pl-10 pr-4 max-h-[36px] h-full text-sm text-gray-900 border border-gray-300 rounded-[18px] bg-white"
+                            placeholder="Bir hisse arayın...">
+                    </div>
+                    <div class="w-full gap-[4px] flex flex-row flex-wrap items-center justify-center py-1">
+                        <a href="#" class="alphabetSearch">A</a>
+                        <a href="#" class="alphabetSearch">B</a>
+                        <a href="#" class="alphabetSearch">C</a>
+                        <a href="#" class="alphabetSearch">E</a>
+                        <a href="#" class="alphabetSearch">F</a>
+                        <a href="#" class="alphabetSearch">G</a>
+                        <a href="#" class="alphabetSearch">I</a>
+                        <a href="#" class="alphabetSearch">K</a>
+                        <a href="#" class="alphabetSearch">L</a>
+                        <a href="#" class="alphabetSearch">M</a>
+                        <a href="#" class="alphabetSearch">N</a>
+                        <a href="#" class="alphabetSearch">O</a>
+                        <a href="#" class="alphabetSearch">P</a>
+                        <a href="#" class="alphabetSearch">R</a>
+                        <a href="#" class="alphabetSearch">S</a>
+                        <a href="#" class="alphabetSearch">T</a>
+                        <a href="#" class="alphabetSearch">U</a>
+                        <a href="#" class="alphabetSearch">V</a>
+                        <a href="#" class="alphabetSearch">X</a>
+                        <a href="#" class="alphabetSearch">Y</a>
+                        <a href="#" class="alphabetSearch">Z</a>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-[24px]">
+                    <div>
+                        <div class="rounded-t-lg bg-[#292F89] py-[15px] px-[16px]">
+                            <span class="font-bold text-white text-[14px] leading-[18px]">AKBANK Hisse Genel Bilgileri</span>
+                        </div>
+                        <div class="border border-[#292F890F] rounded-lg overflow-hidden">
+                            <table class="w-full text-left table-fixed">
+                                <tbody>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Alış</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,85</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Satış</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,34</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Net Değişim</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,54</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Taban</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Tavan</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="rounded-sm border border-[#0628490F]">
+                        <div class="bg-[#292F890F] h-[31px]">
+                            <div class="flex flex-row overflow-x-auto justify-center items-center">
+                                <a href="#" class="bistGraph">BIST</a>
+                                <a href="#" class="bistGraph">USD</a>
+                                <a href="#" class="bistGraph">EURO</a>
+                                <a href="#" class="bistGraph">ALTIN</a>
+                            </div>
+                        </div>
+                        <div class="flex flex-row items-center gap-[6px] px-[15px] py-[16px]">
+                            <h1 class="font-bold text-[32px] leading-[30px] text-[#3DB472]">2.802,75</h1>
+                            <p class="text-[14px] text-[#3DB472]">2,6%</p>
+                            <img src="icons/up.png" class="w-[10px] h-[6px]">
+                        </div>
+                        <div class="flex items-center justify-center py-[16px]">
+                            <img src="icons/chart.png" class="">
+                        </div>
+                        <div class="flex justify-center">
+                            <div class="flex flex-row justify-between items-center max-w-[338px] w-full">
+                                <span class="text-[12px] text-[#062849]">10:00</span>
+                                <span class="text-[12px] text-[#062849]">12:00</span>
+                                <span class="text-[12px] text-[#062849]">14:00</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-center py-[16px]">
+                            <div class="flex flex-row justify-between items-center max-w-[206px] w-full">
+                                <span class="text-[12px] text-[#062849]"><b class="opacity-60">AÇILIŞ:</b> 2779</span>
+                                <span class="text-[12px] text-[#062849]"><b class="opacity-60">KAPANIŞ:</b> 2779</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-end px-[15px] py-[16px]">
+                            <span class="text-[11px] text-[#062849] opacity-60">Son güncelleme: 14:32</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-col gap-[12px]">
+                    <div>
+                        <p class="font-bold text-[16px] capitalize">canlı döviz kurları</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-[450px] w-full">
+                            <thead class="bg-[#292F890F]">
+                                <tr class="dataFirstRow">
+                                    <th class="dataTitleFirst p-4 w-full font-normal text-[12px] leading-[20px] text-[#062849] text-left uppercase">döviz</th>
+                                    <th class="dataTitle uppercase">alış (tl)</th>
+                                    <th class="dataTitle uppercase">satış (tl)</th>
+                                    <th class="dataTitle uppercase">saat</th>
+                                    <th class="dataTitle uppercase">fark (%)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>ABD Doları</span><span class="text-[12px] font-normal">USD/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>EURO</span><span class="text-[12px] font-normal">EUR/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>İngiliz Sterlini</span><span class="text-[12px] font-normal">GBP/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>İsviçre Frangı</span><span class="text-[12px] font-normal">CHF/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>Kanada Doları</span><span class="text-[12px] font-normal">CAD/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>Saudi Riyali</span><span class="text-[12px] font-normal">SAR/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>100 Japon Yen</span><span class="text-[12px] font-normal">JPY/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>Avustralya Doları</span><span class="text-[12px] font-normal">AUD/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>Norveç Kronu</span><span class="text-[12px] font-normal">NOK/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstCol flex flex-col"><span>Danimarka Kronu</span><span class="text-[12px] font-normal">DKK/TRY</span></td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                    <td class="dataCol flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[12px]">
+                    <div>
+                        <p class="font-bold text-[16px]">Repo - Ters Repo Piyasası - <span class="uppercase">kesin alım satın pazarı</span></p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-[600px] w-full">
+                            <thead class="bg-[#292F890F]">
+                                <tr class="dataFirstRow">
+                                    <th class="repoTitleFirst p-4 w-full font-normal text-[12px] leading-[20px] text-[#062849] text-left uppercase">valör</th>
+                                    <th class="repoTitle uppercase">gün</th>
+                                    <th class="repoTitle uppercase">risk kodu</th>
+                                    <th class="repoTitle uppercase">min. oran</th>
+                                    <th class="repoTitle uppercase">max. oran</th>
+                                    <th class="repoTitle uppercase">ort. oran</th>
+                                    <th class="repoTitle uppercase">hacim (tl)</th>
+                                    <th class="repoTitle uppercase">zaman</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="dataFirstRow">
+                                    <td class="repoFirstCol font-bold px-[16px] py-[20px] text-[16px] leading-[20px]">19/12</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">18,25</td>
+                                    <td class="dataCol">23.59</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="flex justify-end h-[52px] border-b border-x border-[#292F890F] items-center px-[16px]">
+                            <span class="text-[14px] text-[#062849] opacity-60 leading-[20px]">Son Güncelleme: 19 Aralık 2022 - 20:46</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-row bg-[#292F89] grid p-[16px] rounded-sm">
+                    <div class="flex flex-col sm:flex-row items-end justify-center gap-[16px]">
+                        <div class="bg-white w-full flex flex-col rounded-sm p-[12px] gap-[16px]">
+                            <div class="flex flex-row justify-start items-center">
+                                <p class="font-bold text-[16px] uppercase">akbank (akbnk)</p>
+                            </div>
+                            <div class="flex flex-row justify-between items-end">
+                                <div class="flex flex-row gap-[10px] justify-start items-center">
+                                    <p class="text-[#D51317] font-bold text-[16px] whitespace-nowrap">16,6400 $</p>
+                                    <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                        <span class="rateDown text-[#D51317]">-2,6%</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col items-end">
+                                    <span class="text-[11px] text-[#062849] opacity-60">Son Güncelleme</span>
+                                    <span class="text-[11px] text-[#062849]">12.20.2022 - 20:35</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-start justify-center w-full gap-[10px]">
+                            <div><h1 class="text-[14px] text-white font-bold">Diğer hisseler</h1></div>
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white uppercase">
+                                <option class="uppercase">akbank (akbnk) detay</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-x-[12px] gap-y-[8px] mt-[16px] text-white text-[14px]">
+                        <span class="opacity-80 text-[14px]">Bağlı Endeksler:</span>
+                        <a href="#" class="indexData">XUTUM</a>
+                        <a href="#" class="indexData">XLBNK</a>
+                        <a href="#" class="indexData">XU100</a>
+                        <a href="#" class="indexData">X100C</a>
+                        <a href="#" class="indexData">X030EA</a>
+                        <a href="#" class="indexData">XU030</a>
+                        <a href="#" class="indexData">XUSRD</a>
+                        <a href="#" class="indexData">XO30S</a>
+                        <a href="#" class="indexData">XO30C</a>
+                        <a href="#" class="indexData">XBANK</a>
+                        <a href="#" class="indexData">XYLDZ</a>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F891A] rounded-sm overflow-x-auto">
+                    <div class="flex flex-row justify-center items-center min-w-max">
+                        <a href="#" class="bist">hisse detay</a>
+                        <a href="#" class="bist">oranlar</a>
+                        <a href="#" class="bist">mali tablolar</a>
+                        <a href="#" class="bist">teknik analiz</a>
+                        <a href="#" class="bist">hisse haberleri</a>
+                    </div>
+                </div>
+
+                
+                <div class="rounded-lg bg-[#0628491A] pt-[16px] px-[2px] pb-[2px] gap-[8px] flex-col flex">
+                    <span class="font-bold text-[#062849] text-[16px] leading-[18px] uppercase px-[16px]">akbnk</span>
+                    <div class="bg-white rounded-[6px] overflow-hidden p-[16px] flex flex-col gap-[12px]">
+                        <span class="text-[#062849] text-[14px]">***AKBNK*** AKBANK T.A.Ş.( Özel Durum Açıklaması (Genel)</span>
+                        <div>
+                            <span class="text-[#062849] text-[12px] leading-[16px] font-bold uppercase">kap</span>
+                            <span class="text-[#062849] text-[12px] leading-[16px] font-normal opacity-60">14 Nisan 2022 16:26</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="w-full rounded-lg">
+                    <div class="text-center text-white text-[14px] font-semibold bg-[#292F891A] py-[16px] gap-0 flex items-center justify-center">
+                        <div class="bg-[#292F89] py-[15px] px-[16px] flex-1 max-w-[208px] max-h-[48px] rounded-l-sm">Netten Brüte</div>
+                        <div class="bg-[#292F891A] py-[15px] px-[16px] flex-1 max-w-[208px] max-h-[48px] rounded-r-sm text-black">Brütten Nete</div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-0 text-white bg-[#062849]">
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Ücret Türü</label>
+                            <select class="bg-transparent border border-white/20 rounded-md h-[44px] px-[12px] text-[14px]">
+                                <option>Normal</option>
+                            </select>
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Zorunlu BES Kapsamında mı?</label>
+                            <div class="flex gap-[24px] items-center h-[44px]">
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="bes"><span>Evet</span></label>
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="bes" checked><span>Hayır</span></label>
+                            </div>
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Özürlülük Durumu</label>
+                            <select class="bg-transparent border border-white/20 rounded-md h-[44px] px-[12px] text-[14px]">
+                                <option>Normal</option>
+                            </select>
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Beş Puanlık SGP İşveren İndiriminden Yararlanma Durumu</label>
+                            <div class="flex flex-wrap gap-[16px] items-center">
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="sgp"><span>Evet yararlanıyoruz</span></label>
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="sgp" checked><span>Hayır yararlanmıyoruz</span></label>
+                            </div>
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Cari Aya Devreden Kümülatif Gelir Vergisi Matrahı</label>
+                            <input type="text" value="0" class="bg-transparent border border-white/20 rounded-md h-[44px] px-[12px] text-[14px]">
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Medeni Durumu</label>
+                            <div class="flex gap-[24px] items-center h-[44px]">
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="medeni"><span>Bekar</span></label>
+                                <label class="flex items-center gap-[6px]"><input type="radio" name="medeni" checked><span>Evli</span></label>
+                            </div>
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Maaş</label>
+                            <input type="text" value="5000 TL" class="bg-[#E5E5E5] text-black rounded-md h-[44px] px-[12px] text-[14px]">
+                        </div>
+                        <div class="p-[24px] flex flex-col gap-[12px]">
+                            <label class="text-[14px] font-bold">Çocuk Sayısı</label>
+                            <select class="bg-transparent border border-white/20 rounded-md h-[44px] px-[12px] text-[14px]">
+                                <option>Yok</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2 p-[24px]">
+                            <button class="w-full h-[48px] bg-[#D51317] rounded-md text-white text-[14px] font-semibold">Hesapla</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-wrap gap-[12px] md:gap-[16px] w-full">
+                    <div class="selectData bg-white mb-3 border border-[#06284966] rounded-sm flex-1 min-w-[140px]">
+                        <select class="text-[16px] h-[48px] p-[12px] w-full">
+                            <option value selected>Halkbank</option>
+                            <option value="vol">Hacim</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[100px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>2025</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[100px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>12 Aylık</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[80px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>TL</option>
+                        </select>
+                    </div>
+                    <div class="selectData bg-[#292F890F] mb-3 px-[12px] flex-1 min-w-[100px]">
+                        <select class="text-[16px] h-[48px] w-full">
+                            <option value selected>Standart</option>
+                        </select>
+                    </div>
+                    <div class="w-full sm:w-auto">
+                        <button class="h-[48px] w-full sm:min-w-[120px] bg-[#D51317] py-[6px] px-[12px] gap-[8px] rounded-lg">
+                            <span class="flex justify-center items-center text-[14px] text-white leading-[18px] font-normal uppercase">göster</span>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <div class="bg-[#292F891A] rounded-sm overflow-x-auto">
+                        <div class="flex flex-row justify-center items-center min-w-max">
+                            <a href="#" class="bist">hisse detay</a>
+                            <a href="#" class="bist">oranlar</a>
+                            <a href="#" class="bist">mali tablolar</a>
+                            <a href="#" class="bist">teknik analiz</a>
+                            <a href="#" class="bist">hisse haberleri</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="bg-[#06284966] py-[15px] px-[16px]">
+                            <span class="font-bold text-white text-[14px] leading-[18px]">T. HALK BANKASI (HALKB) Hisse Mali Tabloları</span>
+                        </div>
+                        <div class="border border-[#292F890F] rounded-lg overflow-hidden">
+                            <table class="w-full text-left table-fixed">
+                                <tbody>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Alış</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,85</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Satış</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,34</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Net Değişim</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,54</td>
+                                    </tr>
+                                    <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Taban</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Tavan</td>
+                                        <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="lg:col-span-4 h-auto flex flex-col gap-[48px]">
+
+               
+                <div class="bg-[#292F89] p-[16px] gap-[16px] flex flex-col rounded-sm">
+                    <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                        <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                            <p class="font-bold text-[16px] leading-[20px]">DOLAR</p>
+                            <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                <span class="rateDown text-[#D51317]">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p></div>
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p></div>
+                        </div>
+                    </div>
+                    <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                        <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                            <p class="font-bold text-[16px] leading-[20px]">EURO</p>
+                            <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                <span class="rateDown text-[#D51317]">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[16px]">18,64 TL</p></div>
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[16px]">18,64 TL</p></div>
+                        </div>
+                    </div>
+                    <div class="bg-white w-full h-[95px] flex flex-col rounded-sm">
+                        <div class="flex flex-row justify-start items-center pt-[12px] pl-[12px] gap-[12px]">
+                            <p class="font-bold text-[16px] leading-[20px]">STERLİN</p>
+                            <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                <span class="rateDown text-[#D51317]">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p></div>
+                            <div class="flex flex-col"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[16px]">18,64 TL</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F89] p-[8px] gap-[8px] grid grid-cols-2 sm:grid-cols-3 rounded-sm">
+                    <div class="bg-white w-full flex grid rounded-sm gap-[12px] p-[8px]">
+                        <div class="flex flex-row justify-start items-center gap-[4px]">
+                            <p class="font-bold text-[12px] leading-[20px]">DOLAR</p>
+                            <div class="bg-[#D51317]/10 max-w-[45px] w-full px-[2px] rounded-sm flex max-h-[14px] h-full">
+                                <span class="rateDown text-[#D51317] font-bold">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                    </div>
+                    <div class="bg-white w-full flex grid rounded-sm gap-[12px] p-[8px]">
+                        <div class="flex flex-row justify-start items-center gap-[4px]">
+                            <p class="font-bold text-[12px] leading-[20px]">EURO</p>
+                            <div class="bg-[#3DB4721A] max-w-[45px] w-full px-[2px] rounded-sm flex max-h-[14px] h-full">
+                                <span class="rateDown text-[#3DB472] font-bold">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[14px]">18,64 TL</p></div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[14px]">18,64 TL</p></div>
+                    </div>
+                    <div class="bg-white w-full flex grid rounded-sm gap-[12px] p-[8px]">
+                        <div class="flex flex-row justify-start items-center gap-[4px]">
+                            <p class="font-bold text-[12px] leading-[20px]">BTC</p>
+                            <div class="bg-[#D51317]/10 max-w-[45px] w-full px-[2px] rounded-sm flex max-h-[14px] h-full">
+                                <span class="rateDown text-[#D51317] font-bold">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                    </div>
+                    <div class="bg-white w-full flex grid rounded-sm gap-[12px] p-[8px]">
+                        <div class="flex flex-row justify-start items-center gap-[4px]">
+                            <p class="font-bold text-[12px] leading-[20px]">BIST</p>
+                            <div class="bg-[#D51317]/10 max-w-[45px] w-full px-[2px] rounded-sm flex max-h-[14px] h-full">
+                                <span class="rateDown text-[#D51317] font-bold">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#D51317] font-bold text-[14px]">18,64 TL</p></div>
+                    </div>
+                    <div class="bg-white w-full flex grid rounded-sm gap-[12px] p-[8px]">
+                        <div class="flex flex-row justify-start items-center gap-[4px]">
+                            <p class="font-bold text-[12px] leading-[20px]">PETROL</p>
+                            <div class="bg-[#3DB4721A] max-w-[45px] w-full px-[2px] rounded-sm flex max-h-[14px] h-full">
+                                <span class="rateDown text-[#3DB472] font-bold">-2,6%</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[14px]">18,64 TL</p></div>
+                        <div class="flex flex-col"><p class="text-[#062849] text-[10px] font-bold opacity-40">ALIŞ</p><p class="text-[#3DB472] font-bold text-[14px]">18,64 TL</p></div>
+                    </div>
+                    <div class="bg-white w-full flex rounded-sm gap-[12px] p-[8px] justify-center items-center">
+                        <img src="icons/24,.png" class="w-[64px] h-[64px]">
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F89] grid p-[16px] rounded-sm">
+                    <div class="flex flex-col items-center justify-center gap-[16px] w-full">
+                        <div class="bg-white w-full flex flex-col rounded-sm py-[12px]">
+                            <div class="flex flex-row justify-start items-center pl-[12px] gap-[12px]">
+                                <p class="font-bold text-[16px] leading-[20px] m-0">Bitcoin Dolar Fiyatı</p>
+                                <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                    <span class="rateDown text-[#D51317]">-2,6%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-row gap-[48px] justify-start items-center pl-[12px] pt-[13px]">
+                                <div class="flex flex-col"><p class="text-[#D51317] font-bold text-[16px]">16,6400 $</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-white w-full rounded-sm py-[12px] px-[16px]">
+                            <div class="flex flex-col gap-[24px]">
+                                <div class="flex flex-row gap-[48px]">
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#062849] font-bold text-[16px]">16,6400 $</p></div>
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">SATIŞ</p><p class="text-[#062849] font-bold text-[16px]">16,6400 $</p></div>
+                                </div>
+                                <div class="flex flex-row gap-[48px]">
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">FARK</p><p class="text-[#062849] font-bold text-[16px]">6,6400 $</p></div>
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">SAAT</p><p class="text-[#062849] font-bold text-[16px]">12:34</p></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white w-full rounded-sm py-[12px] px-[16px]">
+                            <div class="flex flex-col gap-[16px]">
+                                <div class="flex flex-row gap-[48px] border-b border-[#0628490F] pb-[16px]">
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">ALIŞ</p><p class="text-[#062849] font-bold text-[16px]">16,6400 $</p></div>
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">SATIŞ</p><p class="text-[#062849] font-bold text-[16px]">16,6400 $</p></div>
+                                    <div class="flex flex-col gap-[4px]"><p class="text-[#062849] text-[11px] font-bold opacity-40">FARK</p><p class="text-[#062849] font-bold text-[16px]">6,6400 $</p></div>
+                                </div>
+                                <div class="flex flex-row gap-[4px] justify-end">
+                                    <span class="opacity-40 text-[11px] text-[#062849]">Saat</span>
+                                    <span class="text-[11px] text-[#062849]">12:34</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F89] h-auto p-[16px] flex flex-col gap-[24px] rounded-sm">
+                    <div class="flex flex-col gap-[24px]">
+                        <div><span class="capitalize font-bold text-[16px] leading-[30px] text-white">döviz çevirici</span></div>
+                        <div class="relative w-full flex flex-row items-center justify-center">
+                            <input type="text" value="1450"
+                                class="w-full bg-white text-black rounded-sm px-[16px] py-[10px] outline-none text-left font-bold">
+                            <span class="absolute right-[12px] top-1/2 -translate-y-1/2 text-black font-bold">$</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-[12px] justify-between">
+                            <div class="gap-[12px] flex flex-col w-full">
+                                <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white">
+                                    <option>Amerikan Doları</option>
+                                    <option>EUR</option>
+                                    <option>GBP</option>
+                                </select>
+                                <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white text-[16px]">
+                                    <option>Türk Lirası</option>
+                                    <option>EUR</option>
+                                    <option>GBP</option>
+                                </select>
+                            </div>
+                            <div class="flex items-center justify-center">
+                                <button class="h-[40px] w-[40px]"><img src="icons/doviz.png"></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div><span class="text-[20px] text-white">1450 $ = <b>1034,60 ₺</b></span></div>
+                </div>
+
+               
+                <div class="flex flex-col gap-[12px]">
+                    <div class="flex justify-between items-center">
+                        <p class="font-bold text-[24px] leading-[30px] capitalize"><span class="uppercase">bist</span> endeksleri</p>
+                        <button class="dataAllBtn bg-[#292F890F] py-[3px] px-[12px] gap-[8px] text-[12px] rounded-sm max-w-[88px] w-full">
+                            <span>Tümü</span>
+                        </button>
+                    </div>
+                    <div>
+                        <table class="w-full table-fixed">
+                            <thead class="bg-[#292F890F]">
+                                <tr class="dataFirstRow">
+                                    <th></th>
+                                    <th class="dataTitle uppercase">son</th>
+                                    <th class="dataTitle uppercase">net</th>
+                                    <th class="dataTitle uppercase">%</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstColBist text-[12px] flex flex-col">XU100</td>
+                                    <td class="dataColBist">50,85</td>
+                                    <td class="dataColBist">23.679,85</td>
+                                    <td class="dataColBist flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstColBist">XU050</td>
+                                    <td class="dataColBist">50,85</td>
+                                    <td class="dataColBist">23.679,85</td>
+                                    <td class="dataColBist flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstColBist">XU050</td>
+                                    <td class="dataColBist">50,85</td>
+                                    <td class="dataColBist">23.679,85</td>
+                                    <td class="dataColBist flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstColBist">XUMAL</td>
+                                    <td class="dataColBist">50,85</td>
+                                    <td class="dataColBist">23.679,85</td>
+                                    <td class="dataColBist flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="dataFirstRow">
+                                    <td class="dataFirstColBist">XUSIN</td>
+                                    <td class="dataColBist">50,85</td>
+                                    <td class="dataColBist">23.679,85</td>
+                                    <td class="dataColBist flex justify-end">
+                                        <div class="bg-[#D51317]/10 w-auto py-[4px] px-[6px] rounded-sm">
+                                            <span class="datatable-rate down text-[#D51317]">-2,6%</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="flex justify-end px-[15px] py-[16px] border-b border-x border-[#292F890F]">
+                            <span class="text-[11px] text-[#062849] opacity-60">Son güncelleme: 14:32</span>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="flex flex-col gap-[12px]">
+                    <div>
+                        <p class="font-bold text-[24px] leading-[30px] capitalize">1000 TL ne oldu?</p>
+                    </div>
+                    <div class="rounded-sm border border-[#0628491A]">
+                        <div class="flex flex-row overflow-x-auto justify-center items-center bg-[#292F891A]">
+                            <a href="#" class="date">günlük</a>
+                            <a href="#" class="date">haftalık</a>
+                            <a href="#" class="date">aylık</a>
+                            <a href="#" class="date">yıllık</a>
+                        </div>
+                        <div class="p-[16px] md:p-[48px]">
+                            <img src="icons/datechart.png" class="w-full h-auto">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-col bg-[#292F89] grid p-[16px] rounded-sm">
+                    <div class="flex flex-col items-end justify-center gap-[16px]">
+                        <div class="bg-white w-full flex flex-col rounded-sm p-[12px] gap-[16px]">
+                            <div class="flex flex-row justify-start items-center">
+                                <p class="font-bold text-[16px] uppercase">akbank (akbnk)</p>
+                            </div>
+                            <div class="flex flex-row justify-between items-end">
+                                <div class="flex flex-row gap-[10px] justify-start items-center">
+                                    <p class="text-[#D51317] font-bold text-[16px] whitespace-nowrap">16,6400 $</p>
+                                    <div class="bg-[#D51317]/10 max-w-[58px] w-full py-[4px] px-[6px] rounded-sm flex max-h-[22px] h-full">
+                                        <span class="rateDown text-[#D51317]">-2,6%</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col items-end">
+                                    <span class="text-[11px] text-[#062849] opacity-60">Son Güncelleme</span>
+                                    <span class="text-[11px] text-[#062849]">12.20.2022 - 20:35</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-start justify-center w-full gap-[10px]">
+                            <div><h1 class="text-[14px] text-white font-bold">Diğer hisseler</h1></div>
+                            <select class="border border-white/40 text-black rounded-sm px-[16px] py-[10px] text-left w-full text-white uppercase">
+                                <option class="uppercase">akbank (akbnk) detay</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-x-[12px] gap-y-[8px] mt-[16px] text-white text-[14px]">
+                        <span class="opacity-80 text-[14px]">Bağlı Endeksler:</span>
+                        <a href="#" class="indexData">XUTUM</a>
+                        <a href="#" class="indexData">XLBNK</a>
+                        <a href="#" class="indexData">XU100</a>
+                        <a href="#" class="indexData">X100C</a>
+                    </div>
+                </div>
+
+                
+                <div class="rounded-lg bg-[#0628491A] pt-[16px] px-[2px] pb-[2px] gap-[8px] flex-col flex">
+                    <span class="font-bold text-[#062849] text-[16px] leading-[18px] uppercase px-[16px]">akbnk</span>
+                    <div class="bg-white rounded-[6px] overflow-hidden p-[16px] flex flex-col gap-[12px]">
+                        <span class="text-[#062849] text-[14px]">***AKBNK*** AKBANK T.A.Ş.( Özel Durum Açıklaması (Genel)</span>
+                        <div>
+                            <span class="text-[#062849] text-[12px] leading-[16px] font-bold uppercase">kap</span>
+                            <span class="text-[#062849] text-[12px] leading-[16px] font-normal opacity-60">14 Nisan 2022 16:26</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-[#292F891A] rounded-[18px] flex flex-col gap-2 p-1">
+                    <div class="relative w-full grid items-center gap-[8px] pl-[2px]">
+                        <div class="absolute pl-2">
+                            <img src="icons/search-normal.svg" alt="Ara" class="w-6 h-6">
+                        </div>
+                        <input type="text"
+                            class="block w-full py-[6px] pl-10 pr-4 max-h-[40px] h-full text-sm text-gray-900 border border-gray-300 rounded-[18px] bg-white"
+                            placeholder="Bir hisse arayın...">
+                    </div>
+                    <div class="w-full gap-[4px] flex flex-row flex-wrap items-center justify-center py-1">
+                        <a href="#" class="alphabetSearch">A</a>
+                        <a href="#" class="alphabetSearch">B</a>
+                        <a href="#" class="alphabetSearch">C</a>
+                        <a href="#" class="alphabetSearch">E</a>
+                        <a href="#" class="alphabetSearch">F</a>
+                        <a href="#" class="alphabetSearch">G</a>
+                        <a href="#" class="alphabetSearch">I</a>
+                        <a href="#" class="alphabetSearch">K</a>
+                        <a href="#" class="alphabetSearch">L</a>
+                        <a href="#" class="alphabetSearch">M</a>
+                        <a href="#" class="alphabetSearch">N</a>
+                        <a href="#" class="alphabetSearch">O</a>
+                        <a href="#" class="alphabetSearch">P</a>
+                        <a href="#" class="alphabetSearch">R</a>
+                        <a href="#" class="alphabetSearch">S</a>
+                        <a href="#" class="alphabetSearch">T</a>
+                        <a href="#" class="alphabetSearch">U</a>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-col gap-[16px] w-full">
+                    <div class="selectData bg-white mb-3 border border-[#06284966] rounded-sm w-full">
+                        <select class="text-[16px] h-[48px] p-[12px] w-full">
+                            <option value selected>Halkbank</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-2 gap-[12px]">
+                        <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full">
+                            <select class="text-[16px] h-[48px] w-full">
+                                <option value selected>2025</option>
+                            </select>
+                        </div>
+                        <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full">
+                            <select class="text-[16px] h-[48px] w-full">
+                                <option value selected>12 Aylık</option>
+                            </select>
+                        </div>
+                        <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full">
+                            <select class="text-[16px] h-[48px] w-full">
+                                <option value selected>TL</option>
+                            </select>
+                        </div>
+                        <div class="selectData bg-[#292F890F] mb-3 px-[12px] w-full">
+                            <select class="text-[16px] h-[48px] w-full">
+                                <option value selected>Standart</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="h-[48px] w-full bg-[#D51317] py-[6px] px-[12px] gap-[8px] rounded-lg">
+                        <span class="flex justify-center items-center text-[14px] text-white leading-[18px] font-normal uppercase">göster</span>
+                    </button>
+                </div>
+
+                
+                <div>
+                    <div class="bg-[#292F891A] rounded-sm overflow-x-auto">
+                        <div class="flex flex-row justify-center items-center min-w-max">
+                            <a href="#" class="bist">hisse detay</a>
+                            <a href="#" class="bist">oranlar</a>
+                            <a href="#" class="bist">mali tablolar</a>
+                        </div>
+                    </div>
+                    <div class="bg-[#06284966] py-[15px] px-[16px]">
+                        <span class="font-bold text-white text-[14px] leading-[18px]">T. HALK BANKASI (HALKB) Hisse Mali Tabloları</span>
+                    </div>
+                    <div class="border border-[#292F890F] rounded-lg overflow-hidden">
+                        <table class="w-full text-left table-fixed">
+                            <tbody>
+                                <tr class="border-b border-[#292F890F]">
+                                    <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Alış</td>
+                                    <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,85</td>
+                                </tr>
+                                <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                    <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Satış</td>
+                                    <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,34</td>
+                                </tr>
+                                <tr class="border-b border-[#292F890F]">
+                                    <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Net Değişim</td>
+                                    <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,54</td>
+                                </tr>
+                                <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                    <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Taban</td>
+                                    <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                </tr>
+                                <tr>
+                                    <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Tavan</td>
+                                    <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col md:flex-row gap-[24px]">
+            <div class="w-full md:max-w-[308px]">
+                <div class="rounded-t-lg bg-[#292F89] py-[15px] px-[16px]">
+                    <span class="font-bold text-white text-[14px] leading-[18px]">AKBANK Hisse Genel Bilgileri</span>
+                </div>
+                <div class="border border-[#292F890F] rounded-lg overflow-hidden">
+                    <table class="akbankTable w-full text-left table-fixed">
+                        <tbody>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Alış</td>
+                                <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,85</td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Satış</td>
+                                <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,34</td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Net Değişim</td>
+                                <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">9,54</td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Taban</td>
+                                <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                            </tr>
+                            <tr>
+                                <td class="w-1/2 p-[16px] text-[#062849] border-r border-[#292F890F]">Tavan</td>
+                                <td class="w-1/2 p-[16px] text-[#062849] font-bold text-right text-[16px]">5,34</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="w-full md:max-w-[416px]">
+                <div class="rounded-t-lg bg-[#292F89] py-[15px] px-[16px]">
+                    <span class="font-bold text-white text-[14px] leading-[18px]">AKBANK Hisse Genel Bilgileri</span>
+                </div>
+                <div class="border border-[#292F890F] rounded-lg overflow-hidden overflow-x-auto">
+                    <table class="akbankTable w-full text-left table-fixed min-w-[300px]">
+                        <tbody>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="dataFirstCol border-r border-[#292F890F]">
+                                    <div class="font-normal">Hareketli Ortalama (10)</div>
+                                    <div>11,77</div>
+                                </td>
+                                <td class="dataFirstCol">
+                                    <div class="font-normal">CCI (14)</div>
+                                    <div>-67,44</div>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="dataFirstCol border-r border-[#292F890F]">
+                                    <div class="font-normal">Stochastic Oscilator(5)</div>
+                                    <div>13,18</div>
+                                </td>
+                                <td class="dataFirstCol">
+                                    <div class="font-normal">RSI (14)</div>
+                                    <div>13,18</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="w-full md:max-w-[526px]">
+                <div class="rounded-t-lg bg-[#292F89] py-[15px] px-[16px]">
+                    <span class="font-bold text-white text-[14px] leading-[18px]">AKBANK Hisse Genel Bilgileri</span>
+                </div>
+                <div class="border border-[#292F890F] rounded-lg overflow-hidden overflow-x-auto">
+                    <table class="akbankTable text-left table-fixed min-w-[360px] w-full">
+                        <tbody>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">Beta</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">Piyasa Değeri (TL)</div><div>56.051.681.837.67</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">Halka Açıklık Oranı</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">Özsermaye (TL)(**)</div><div>89.843.618.000.00</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">BIST-100'deki Ağırlığı</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">Sermaye (TL)(**)</div><div>4.969.120.730,29</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">BIST-100'deki Ağırlığı</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">Sermaye (TL)(**)</div><div>4.969.120.730,29</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">F/K Oranı</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">Net Kar (TL)(**)</div><div>4.969.120.730,29</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">Piyasa Değ. / Defter Değ.</div><div>9,54</div></td>
+                                <td class="dataFirstCol"><div class="font-normal">2022-9 Bilanço dönemi için</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">Dibe Uzaklık(*)</div><div>9,54</div></td>
+                            </tr>
+                            <tr class="border-b border-[#292F890F] bg-[#292F8905]">
+                                <td class="dataFirstCol border-r border-[#292F890F]"><div class="font-normal">* Yıllık</div></td>
+                                <td class="dataFirstCol"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </main>
+</body>
+</html>

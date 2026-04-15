@@ -1,0 +1,366 @@
+@import "tailwindcss";
+
+
+
+.dataTitle {
+  @apply p-[16px] min-w-[144px] w-full font-normal text-[12px] leading-[20px] text-[#062849] text-right;
+}
+.dataFirstCol {
+  @apply font-bold px-[16px] py-[8px] text-[16px] leading-[20px] text-[#062849];
+}
+.dataFirstColBist {
+  @apply font-bold px-[16px] py-[8px] text-[12px] leading-[20px] text-[#062849];
+}
+.currencyFirstCol {
+  @apply p-[12px] text-[16px] leading-[20px] text-[#062849];
+}
+.dataFirstRow {
+  @apply border-1 border-[#292F890F] hover:bg-[#292F890F] transition-colors;
+}
+.dataCol {
+  @apply text-right font-normal px-[16px] py-[8px] text-[16px] leading-[20px] text-[#062849];
+}
+.dataColBist {
+  @apply text-right font-normal px-[14px] py-[8px] text-[12px] leading-[20px] text-[#062849];
+}
+.repoTitle {
+  @apply p-[16px] min-w-[107px] w-full font-normal text-[12px] leading-[20px] text-[#062849] text-right;
+}
+.akbankTable tr {
+  @apply h-[72px] whitespace-nowrap;
+}
+
+
+
+.datatable-rate.down:after {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 6px;
+  margin-left: 4px;
+  background-image: url("/icons/down.png");
+}
+.datatable-rate.down {
+  @apply flex items-center;
+}
+.rateDown:after {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 6px;
+  margin-left: 4px;
+  background-image: url("/icons/down.png");
+}
+.rateDown {
+  @apply flex text-[11px] leading-[14px] items-center justify-center;
+}
+.dataTitle:after {
+  content: '';
+  width: 8px;
+  height: 6px;
+  display: inline-block;
+  margin-left: 10px;
+  margin-bottom: 2px;
+  background-image: url("/icons/up.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.dataTitleFirst:after {
+  content: '';
+  width: 8px;
+  height: 6px;
+  display: inline-block;
+  margin-left: 10px;
+  margin-bottom: 2px;
+  background-image: url("/icons/up.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.dataAllBtn:after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  margin-left: 10px;
+  margin-bottom: 2px;
+  background-image: url("/icons/right.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+
+
+.bist {
+  @apply px-[16px] py-[15px] text-[#292F89] font-bold text-[14px] leading-[18px] flex justify-center items-center whitespace-nowrap hover:bg-[#292F891A] transition-colors w-full uppercase active:bg-[#292F89] active:text-white;
+}
+.date {
+  @apply px-[14px] py-[8px] text-[#062849] font-bold text-[12px] leading-[18px] flex justify-center items-center whitespace-nowrap hover:bg-[#292F891A] transition-colors w-full uppercase active:bg-[#292F89] active:text-white opacity-60;
+}
+.bistGraph {
+  @apply px-[14px] py-[8px] text-[12px] font-bold text-[#062849] flex justify-center items-center whitespace-nowrap hover:bg-[#292F891A] transition-colors w-full opacity-60 h-[31px];
+}
+.alphabetSearch {
+  @apply font-bold text-[12px] leading-[18px] w-[18px] h-[18px] hover:bg-[#292F89] hover:text-white transition-colors rounded-full flex justify-center items-center cursor-pointer;
+}
+.indexData {
+  @apply font-bold hover:underline text-[14px];
+}
+
+
+.repoFirstCol {
+  @apply font-bold px-[16px] py-[20px] text-[16px] leading-[20px];
+}
+
+
+
+@media (max-width: 1024px) {
+
+  main {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .selectDataContent {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .selectDataContent .selectData select {
+    min-width: unset !important;
+    width: 100% !important;
+  }
+
+  .grid.grid-cols-12 {
+    grid-template-columns: 1fr !important;
+  }
+  .col-span-8,
+  .col-span-4 {
+    grid-column: span 1 !important;
+  }
+
+  .bg-\[#292F89\].h-\[127px\] .flex.flex-row {
+    flex-direction: column !important;
+    height: auto !important;
+  }
+  .bg-\[#292F89\].h-\[127px\] {
+    height: auto !important;
+  }
+
+  .bg-\[#292F89\].h-\[112px\] {
+    height: auto !important;
+  }
+  .bg-\[#292F89\].h-\[112px\] .grid.grid-cols-12 {
+    grid-template-columns: 1fr !important;
+  }
+  .bg-\[#292F89\].h-\[112px\] .col-span-4,
+  .bg-\[#292F89\].h-\[112px\] .col-span-8 {
+    grid-column: span 1 !important;
+  }
+
+  .grid.grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .bg-\[#292F89\].h-auto .flex.flex-row.gap-\[24px\] {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .bg-\[#062849\].grid.grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+  .bg-\[#062849\] .col-span-2 {
+    grid-column: span 1 !important;
+  }
+
+  .flex.flex-row.gap-\[20px\] {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .flex.flex-row.gap-\[20px\] .selectData {
+    flex: 1 1 45% !important;
+    min-width: 140px !important;
+  }
+  .flex.flex-row.gap-\[20px\] > div:last-child {
+    flex: 1 1 100% !important;
+  }
+
+  .flex.flex-row.justify-between {
+    flex-direction: column !important;
+    gap: 12px !important;
+    align-items: flex-start !important;
+  }
+
+  .flex.flex-row.gap-\[24px\] > div.max-w-\[308px\],
+  .flex.flex-row.gap-\[24px\] > div.max-w-\[416px\],
+  .flex.flex-row.gap-\[24px\] > div.max-w-\[526px\] {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .flex.flex-row.gap-\[24px\] {
+    flex-direction: column !important;
+  }
+
+  .dataTable {
+    overflow-x: auto !important;
+    width: 100% !important;
+  }
+  .dataTable table {
+    min-width: 700px;
+  }
+
+  .dataTable + div table,
+  table.min-w-\[526px\] {
+    overflow-x: auto !important;
+  }
+
+  .akbankTable {
+    min-width: unset !important;
+    width: 100% !important;
+    white-space: normal !important;
+  }
+  .akbankTable tr {
+    height: auto !important;
+    white-space: normal !important;
+  }
+}
+
+
+
+@media (max-width: 640px) {
+
+  main {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    padding-top: 20px !important;
+  }
+
+  .gap-\[80px\] {
+    gap: 40px !important;
+  }
+  .gap-\[48px\] {
+    gap: 24px !important;
+  }
+
+ 
+  .dataTitle {
+    padding: 10px 8px !important;
+    min-width: 90px !important;
+    font-size: 11px !important;
+  }
+  .dataFirstCol {
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+  }
+  .dataCol {
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+  }
+
+ 
+  .dataTableTitle h1 {
+    font-size: 18px !important;
+  }
+
+
+  .flex.items-center button.w-\[32px\] {
+    width: 26px !important;
+    height: 26px !important;
+    font-size: 12px !important;
+  }
+
+  .flex.items-center.gap-\[12px\] span {
+    font-size: 12px !important;
+  }
+
+ 
+  .flex.flex-row.gap-\[24px\].justify-between {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  
+  .bg-\[#292F89\].grid.grid-cols-3 {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    padding: 8px !important;
+  }
+
+
+  .dataColBist,
+  .dataFirstColBist {
+    padding: 6px 8px !important;
+    font-size: 11px !important;
+  }
+
+
+  .flex.flex-row.gap-\[16px\].w-full {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .flex.flex-row.gap-\[16px\].w-full .selectData,
+  .flex.flex-row.gap-\[16px\].w-full .grid.grid-cols-2 {
+    width: 100% !important;
+  }
+
+  
+  .grid.grid-cols-2.gap-\[16px\] {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+  }
+
+  .bg-\[#062849\] .flex.gap-\[24px\].items-center {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    height: auto !important;
+  }
+
+  .text-center.text-white .bg-\[#292F89\],
+  .text-center.text-white .bg-\[#292F891A\] {
+    max-width: unset !important;
+    flex: 1 !important;
+  }
+
+  .flex.flex-wrap.items-center.gap-x-\[12px\] {
+    gap: 6px !important;
+  }
+
+  .bg-\[#292F891A\].rounded-\[18px\] .alphabetSearch {
+    width: 14px !important;
+    height: 14px !important;
+    font-size: 10px !important;
+  }
+
+  .grid.grid-cols-1 table {
+    min-width: 600px;
+    display: block;
+    overflow-x: auto;
+  }
+
+  .flex.flex-col.gap-\[12px\] table {
+    min-width: 450px;
+    display: block;
+    overflow-x: auto;
+  }
+
+  .p-\[48px\] {
+    padding: 16px !important;
+  }
+
+  h1.text-\[24px\] {
+    font-size: 18px !important;
+  }
+}
+
+
+
+.tableContent,
+.dataTable {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.dataTable table,
+.flex.flex-col.gap-\[12px\] > table {
+  min-width: max-content;
+}
